@@ -1,0 +1,154 @@
+'use client';
+
+const quickLinks = [
+    { label: 'Home', href: '#home' },
+    { label: 'About', href: '#about' },
+    { label: 'Services', href: '#services' },
+    { label: 'Trainers', href: '#trainers' },
+    { label: 'Membership', href: '#membership' },
+    { label: 'Contact', href: '#contact' },
+];
+
+export default function Footer() {
+    return (
+        <footer style={{ background: '#000', borderTop: '1px solid rgba(229,28,35,0.3)' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '4rem 2rem 2rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr', gap: '4rem', marginBottom: '3rem' }}>
+                    {/* Brand */}
+                    <div>
+                        <div className="font-display" style={{
+                            fontSize: '2rem', fontWeight: 900, letterSpacing: '0.05em',
+                            textTransform: 'uppercase', marginBottom: '1rem',
+                        }}>
+                            <span style={{ color: '#e51c23' }}>JUST</span>
+                            <span style={{ color: 'white' }}> FITT</span>
+                            <span style={{ color: '#e51c23' }}> GYM</span>
+                        </div>
+                        <p style={{ color: '#666', lineHeight: 1.8, fontSize: '0.9rem', maxWidth: '320px', marginBottom: '1.5rem' }}>
+                            Dwarka's premier fitness center. We are committed to transforming lives through
+                            fitness, one rep at a time.
+                        </p>
+                        {/* Social Icons */}
+                        <div style={{ display: 'flex', gap: '0.75rem' }}>
+                            <a
+                                href="https://instagram.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{
+                                    width: '40px', height: '40px',
+                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                    textDecoration: 'none', fontSize: '1.1rem',
+                                    transition: 'border-color 0.3s, background 0.3s',
+                                }}
+                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#e51c23'; e.currentTarget.style.background = 'rgba(229,28,35,0.15)'; }}
+                                onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'; e.currentTarget.style.background = '#111'; }}
+                                aria-label="Instagram"
+                            >📸</a>
+                            <a
+                                href="https://facebook.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{
+                                    width: '40px', height: '40px',
+                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                    textDecoration: 'none', fontSize: '1.1rem',
+                                    transition: 'border-color 0.3s, background 0.3s',
+                                }}
+                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#e51c23'; e.currentTarget.style.background = 'rgba(229,28,35,0.15)'; }}
+                                onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'; e.currentTarget.style.background = '#111'; }}
+                                aria-label="Facebook"
+                            >👥</a>
+                            <a
+                                href="https://wa.me/919899450419"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{
+                                    width: '40px', height: '40px',
+                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                    textDecoration: 'none', fontSize: '1.1rem',
+                                    transition: 'border-color 0.3s, background 0.3s',
+                                }}
+                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#25D366'; e.currentTarget.style.background = 'rgba(37,211,102,0.15)'; }}
+                                onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'; e.currentTarget.style.background = '#111'; }}
+                                aria-label="WhatsApp"
+                            >💬</a>
+                        </div>
+                    </div>
+
+                    {/* Quick Links */}
+                    <div>
+                        <div className="font-display" style={{
+                            fontSize: '1rem', fontWeight: 800, textTransform: 'uppercase',
+                            letterSpacing: '0.15em', color: '#e51c23', marginBottom: '1.25rem',
+                        }}>Quick Links</div>
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                            {quickLinks.map(l => (
+                                <a
+                                    key={l.href}
+                                    href={l.href}
+                                    style={{ color: '#666', textDecoration: 'none', fontSize: '0.9rem', transition: 'color 0.2s' }}
+                                    onMouseEnter={e => (e.currentTarget.style.color = '#e51c23')}
+                                    onMouseLeave={e => (e.currentTarget.style.color = '#666')}
+                                >
+                                    → {l.label}
+                                </a>
+                            ))}
+                        </div>
+                    </div>
+
+                    {/* Contact Info */}
+                    <div>
+                        <div className="font-display" style={{
+                            fontSize: '1rem', fontWeight: 800, textTransform: 'uppercase',
+                            letterSpacing: '0.15em', color: '#e51c23', marginBottom: '1.25rem',
+                        }}>Contact</div>
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                            <div style={{ color: '#666', fontSize: '0.9rem', lineHeight: 1.7 }}>
+                                3 Ashirwad Chowk<br />
+                                Manish Twin Plaza<br />
+                                Sector 11, Dwarka<br />
+                                Delhi – 110075
+                            </div>
+                            <a href="tel:+919899450419" style={{ color: '#e51c23', fontSize: '0.95rem', textDecoration: 'none', fontWeight: 600 }}>
+                                +91 98994 50419
+                            </a>
+                            <div style={{ color: '#666', fontSize: '0.85rem' }}>
+                                Mon–Sat: 5:00 AM – 10:00 PM<br />
+                                Sunday: 6:00 AM – 8:00 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Bottom */}
+                <div style={{
+                    borderTop: '1px solid rgba(255,255,255,0.07)',
+                    paddingTop: '2rem',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    flexWrap: 'wrap',
+                    gap: '1rem',
+                }}>
+                    <div style={{ color: '#444', fontSize: '0.85rem' }}>
+                        © {new Date().getFullYear()} Just Fitt Gym. All rights reserved. Dwarka, Delhi.
+                    </div>
+                    <div style={{ color: '#e51c23', fontSize: '0.85rem', fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em' }}>
+                        NO EXCUSES. JUST FITT. 💪
+                    </div>
+                </div>
+            </div>
+
+            <style>{`
+        @media (max-width: 768px) {
+          footer > div > div:first-child {
+            grid-template-columns: 1fr !important;
+          }
+        }
+      `}</style>
+        </footer>
+    );
+}
