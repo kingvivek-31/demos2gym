@@ -79,22 +79,22 @@ export default function Membership() {
     return (
         <>
             {/* PRICING */}
-            <section id="membership" style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
-                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                    <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+            <section id="membership" style={{ background: 'var(--bg-main)', padding: 'clamp(4rem, 10vw, 10rem) 0' }}>
+                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)' }}>
+                    <div style={{ textAlign: 'center', marginBottom: 'clamp(3rem, 8vw, 6rem)' }}>
                         <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                             Membership
                         </div>
                         <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
                             CHOOSE YOUR <span style={{ color: 'var(--text-main)' }}>PLAN</span>
                         </h2>
-                        <p style={{ color: 'var(--text-muted)', marginTop: '1rem' }}>No hidden fees. Cancel anytime.</p>
+                        <p style={{ color: 'var(--text-muted)', marginTop: '1rem', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)' }}>No hidden fees. Cancel anytime.</p>
                     </div>
 
                     <div style={{
                         display: 'grid',
-                        gridTemplateColumns: 'repeat(3, 1fr)',
-                        gap: '1.5rem',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                        gap: 'clamp(1rem, 3vw, 1.5rem)',
                         alignItems: 'center',
                     }}>
                         {plans.map((p, i) => (

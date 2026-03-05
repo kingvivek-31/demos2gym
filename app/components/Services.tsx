@@ -45,24 +45,24 @@ export default function Services() {
     return (
         <>
             {/* SERVICES */}
-            <section id="services" style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
-                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                    <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+            <section id="services" style={{ background: 'var(--bg-main)', padding: 'clamp(4rem, 10vw, 10rem) 0' }}>
+                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)' }}>
+                    <div style={{ textAlign: 'center', marginBottom: 'clamp(3rem, 8vw, 6rem)' }}>
                         <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                             What We Offer
                         </div>
                         <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
                             OUR <span style={{ color: 'var(--text-main)' }}>SERVICES</span>
                         </h2>
-                        <p style={{ color: 'var(--text-muted)', marginTop: '1rem', maxWidth: '500px', margin: '1rem auto 0' }}>
+                        <p style={{ color: 'var(--text-muted)', marginTop: '1rem', maxWidth: '500px', margin: '1rem auto 0', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)' }}>
                             Everything you need to build your strongest self, under one roof.
                         </p>
                     </div>
 
                     <div style={{
                         display: 'grid',
-                        gridTemplateColumns: 'repeat(3, 1fr)',
-                        gap: '1.5rem',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+                        gap: 'clamp(1rem, 3vw, 1.5rem)',
                     }}>
                         {services.map((s, i) => (
                             <div key={i} className={`service-card animate-reveal delay-${(i % 3 + 1) * 100}`}>
@@ -94,9 +94,9 @@ export default function Services() {
             </div>
 
             {/* WHY CHOOSE US */}
-            <section style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
-                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '5rem', alignItems: 'center' }}>
+            <section style={{ background: 'var(--bg-main)', padding: 'clamp(4rem, 10vw, 10rem) 0' }}>
+                <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 'clamp(2rem, 8vw, 5rem)', alignItems: 'start' }}>
                         <div>
                             <div className="section-tag">Our Advantage</div>
                             <h2 className="section-title" style={{ marginBottom: '2.5rem' }}>

@@ -20,12 +20,34 @@ export default function Navbar() {
         return () => window.removeEventListener('scroll', onScroll);
     }, []);
 
+    useEffect(() => {
+        if (menuOpen) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = 'unset';
+        }
+    }, [menuOpen]);
+
     return (
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ 
+                maxWidth: '1280px', 
+                margin: '0 auto', 
+                padding: '0 clamp(1rem, 5vw, 2rem)', 
+                display: 'flex', 
+                alignItems: 'center', 
+                justifyContent: 'space-between',
+                width: '100%',
+            }}>
                 {/* Logo */}
-                <a href="#home" style={{ textDecoration: 'none' }}>
-                    <span className="font-display" style={{ fontSize: '1.7rem', fontWeight: 900, letterSpacing: '0.05em', textTransform: 'capitalize' }}>
+                <a href="#home" style={{ textDecoration: 'none', flexShrink: 0 }}>
+                    <span className="font-display" style={{ 
+                        fontSize: 'clamp(1.3rem, 4vw, 1.7rem)', 
+                        fontWeight: 900, 
+                        letterSpacing: '0.05em', 
+                        textTransform: 'capitalize',
+                        whiteSpace: 'nowrap',
+                    }}>
                         <span style={{ color: 'var(--text-main)' }}>JUST</span>
                         <span style={{ color: 'var(--accent)' }}> FITT</span>
                         <span style={{ color: 'var(--text-main)' }}> GYM</span>
@@ -33,7 +55,7 @@ export default function Navbar() {
                 </a>
 
                 {/* Desktop Links */}
-                <div style={{ display: 'flex', gap: '2.5rem', alignItems: 'center' }} className="desktop-nav">
+                <div className="desktop-nav" style={{ gap: 'clamp(1.5rem, 3vw, 2.5rem)' }}>
                     {links.map(l => (
                         <a
                             key={l.href}
@@ -43,7 +65,7 @@ export default function Navbar() {
                                 textDecoration: 'none',
                                 fontFamily: 'Inter, sans-serif',
                                 fontWeight: 600,
-                                fontSize: '0.95rem',
+                                fontSize: 'clamp(0.85rem, 1.5vw, 0.95rem)',
                                 letterSpacing: '0.1em',
                                 textTransform: 'capitalize',
                                 transition: 'color 0.2s',
@@ -54,33 +76,35 @@ export default function Navbar() {
                             {l.label}
                         </a>
                     ))}
-                    <a href="#membership" className="btn-primary" style={{ fontSize: '0.9rem', padding: '0.6rem 1.5rem' }}>
+                    <a href="#membership" className="btn-primary" style={{ fontSize: '0.9rem', padding: '0.6rem 1.5rem', whiteSpace: 'nowrap' }}>
                         Join Now
                     </a>
                 </div>
 
-                {/* Mobile Hamburger */}
+                {/* Mobile Hamburger Button */}
                 <button
                     onClick={() => setMenuOpen(!menuOpen)}
-                    style={{ background: 'none', border: 'none', cursor: 'pointer', display: 'none', flexDirection: 'column', gap: '5px', padding: '4px' }}
-                    className="mobile-menu-btn"
+                    className={`menu-toggle ${menuOpen ? 'active' : ''}`}
                     aria-label="Toggle menu"
+                    style={{ marginLeft: 'auto' }}
                 >
-                    {[0, 1, 2].map(i => (
-                        <span key={i} style={{ display: 'block', width: '24px', height: '2px', background: 'var(--text-main)', transition: 'all 0.3s' }} />
-                    ))}
+                    <span />
+                    <span />
+                    <span />
                 </button>
             </div>
 
             {/* Mobile Menu */}
             {menuOpen && (
                 <div style={{
-                    background: 'var(--bg-card)',
+                    background: 'rgba(255, 252, 250, 0.98)',
+                    backdropFilter: 'blur(20px)',
                     borderTop: '1px solid var(--border-light)',
-                    padding: '1.5rem 2rem',
+                    padding: 'clamp(1.25rem, 5vw, 2rem)',
                     display: 'flex',
                     flexDirection: 'column',
-                    gap: '1.25rem',
+                    gap: '1rem',
+                    width: '100%',
                 }}>
                     {links.map(l => (
                         <a
@@ -92,26 +116,30 @@ export default function Navbar() {
                                 textDecoration: 'none',
                                 fontFamily: 'Inter, sans-serif',
                                 fontWeight: 700,
-                                fontSize: '1.3rem',
-                                letterSpacing: '0.1em',
+                                fontSize: 'clamp(1rem, 4vw, 1.1rem)',
+                                letterSpacing: '0.05em',
                                 textTransform: 'capitalize',
+                                padding: '0.5rem 0',
+                                borderBottom: '1px solid var(--border-light)',
                             }}
                         >
                             {l.label}
                         </a>
                     ))}
-                    <a href="#membership" className="btn-primary" onClick={() => setMenuOpen(false)} style={{ textAlign: 'center' }}>
+                    <a 
+                        href="#membership" 
+                        className="btn-primary" 
+                        onClick={() => setMenuOpen(false)} 
+                        style={{ 
+                            textAlign: 'center',
+                            marginTop: '0.5rem',
+                            fontSize: '1rem',
+                        }}
+                    >
                         Join Now
                     </a>
                 </div>
             )}
-
-            <style>{`
-        @media (max-width: 900px) {
-          .desktop-nav { display: none !important; }
-          .mobile-menu-btn { display: flex !important; }
-        }
-      `}</style>
         </nav>
     );
 }

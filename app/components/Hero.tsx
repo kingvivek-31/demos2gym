@@ -26,7 +26,7 @@ export default function Hero() {
                 style={{ backgroundImage: "url('/gym-hero.png')", transition: 'transform 8s ease', transform: 'scale(1.1)' }}
             />
 
-            <div className="hero-content" style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem', width: '100%' }}>
+            <div className="hero-content" style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)', width: '100%' }}>
                 <div style={{ maxWidth: '850px' }}>
                     {/* Tag */}
                     <div style={{ marginBottom: '1.5rem' }}>
@@ -82,7 +82,7 @@ export default function Hero() {
                     </p>
 
                     {/* CTA Buttons */}
-                    <div className="animate-reveal visible delay-300" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                    <div className="animate-reveal visible delay-300" style={{ display: 'flex', gap: 'clamp(0.75rem, 2vw, 1rem)', flexWrap: 'wrap' }}>
                         <a href="#membership" className="btn-primary">
                             → Join Now
                         </a>
@@ -132,19 +132,19 @@ export default function Hero() {
                 <div style={{
                     maxWidth: '1280px',
                     margin: '0 auto',
-                    padding: '1.25rem 2rem',
+                    padding: 'clamp(0.75rem, 2vw, 1.25rem) clamp(1rem, 5vw, 2rem)',
                     display: 'flex',
                     justifyContent: 'space-around',
                     flexWrap: 'wrap',
-                    gap: '1rem',
+                    gap: 'clamp(0.75rem, 2vw, 1rem)',
                     color: 'var(--text-main)',
                 }}>
                     {stats.map((s, i) => (
-                        <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                            <span style={{ fontSize: '1.5rem' }}>{s.icon}</span>
+                        <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 'clamp(0.5rem, 2vw, 0.75rem)' }}>
+                            <span style={{ fontSize: 'clamp(1.2rem, 3vw, 1.5rem)' }}>{s.icon}</span>
                             <div>
-                                <div className="font-display" style={{ fontSize: '1.5rem', fontWeight: 900, lineHeight: 1 }}>{s.value}</div>
-                                <div style={{ fontSize: '0.8rem', opacity: 0.85, textTransform: 'capitalize', letterSpacing: '0.1em' }}>{s.label}</div>
+                                <div className="font-display" style={{ fontSize: 'clamp(1.1rem, 3vw, 1.5rem)', fontWeight: 900, lineHeight: 1 }}>{s.value}</div>
+                                <div style={{ fontSize: 'clamp(0.65rem, 1.5vw, 0.8rem)', opacity: 0.85, textTransform: 'capitalize', letterSpacing: '0.1em' }}>{s.label}</div>
                             </div>
                         </div>
                     ))}

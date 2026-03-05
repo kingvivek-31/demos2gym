@@ -12,24 +12,24 @@ const quickLinks = [
 export default function Footer() {
     return (
         <footer style={{ background: 'var(--bg-main)', borderTop: '1px solid var(--border-light)' }}>
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '4rem 2rem 2rem' }}>
-                <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr', gap: '4rem', marginBottom: '3rem' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: 'clamp(2rem, 6vw, 4rem) clamp(1rem, 5vw, 2rem) clamp(1rem, 3vw, 2rem)' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: 'clamp(2rem, 5vw, 4rem)', marginBottom: 'clamp(2rem, 5vw, 3rem)' }}>
                     {/* Brand */}
                     <div>
                         <div className="font-display" style={{
-                            fontSize: '2rem', fontWeight: 900, letterSpacing: '0.05em',
+                            fontSize: 'clamp(1.5rem, 4vw, 2rem)', fontWeight: 900, letterSpacing: '0.05em',
                             textTransform: 'capitalize', marginBottom: '1rem',
                         }}>
                             <span style={{ color: 'var(--text-main)' }}>JUST</span>
                             <span style={{ color: 'white' }}> FITT</span>
                             <span style={{ color: 'var(--text-main)' }}> GYM</span>
                         </div>
-                        <p style={{ color: '#666', lineHeight: 1.8, fontSize: '0.9rem', maxWidth: '320px', marginBottom: '1.5rem' }}>
+                        <p style={{ color: '#666', lineHeight: 1.8, fontSize: 'clamp(0.8rem, 2vw, 0.9rem)', maxWidth: '320px', marginBottom: '1.5rem' }}>
                             Dwarka's premier fitness center. We are committed to transforming lives through
                             fitness, one rep at a time.
                         </p>
                         {/* Social Icons */}
-                        <div style={{ display: 'flex', gap: '0.75rem' }}>
+                        <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                             <a
                                 href="https://instagram.com"
                                 target="_blank"
@@ -81,7 +81,7 @@ export default function Footer() {
                     {/* Quick Links */}
                     <div>
                         <div className="font-display" style={{
-                            fontSize: '1rem', fontWeight: 800, textTransform: 'capitalize',
+                            fontSize: 'clamp(0.9rem, 2vw, 1rem)', fontWeight: 800, textTransform: 'capitalize',
                             letterSpacing: '0.15em', color: 'var(--text-main)', marginBottom: '1.25rem',
                         }}>Quick Links</div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
@@ -89,7 +89,7 @@ export default function Footer() {
                                 <a
                                     key={l.href}
                                     href={l.href}
-                                    style={{ color: '#666', textDecoration: 'none', fontSize: '0.9rem', transition: 'color 0.2s' }}
+                                    style={{ color: '#666', textDecoration: 'none', fontSize: 'clamp(0.8rem, 2vw, 0.9rem)', transition: 'color 0.2s' }}
                                     onMouseEnter={e => (e.currentTarget.style.color = '#ffffff')}
                                     onMouseLeave={e => (e.currentTarget.style.color = '#666')}
                                 >
@@ -102,20 +102,20 @@ export default function Footer() {
                     {/* Contact Info */}
                     <div>
                         <div className="font-display" style={{
-                            fontSize: '1rem', fontWeight: 800, textTransform: 'capitalize',
+                            fontSize: 'clamp(0.9rem, 2vw, 1rem)', fontWeight: 800, textTransform: 'capitalize',
                             letterSpacing: '0.15em', color: 'var(--text-main)', marginBottom: '1.25rem',
                         }}>Contact</div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-                            <div style={{ color: '#666', fontSize: '0.9rem', lineHeight: 1.7 }}>
+                            <div style={{ color: '#666', fontSize: 'clamp(0.8rem, 2vw, 0.9rem)', lineHeight: 1.7 }}>
                                 3 Ashirwad Chowk<br />
                                 Manish Twin Plaza<br />
                                 Sector 11, Dwarka<br />
                                 Delhi – 110075
                             </div>
-                            <a href="tel:+919899450419" style={{ color: 'var(--text-main)', fontSize: '0.95rem', textDecoration: 'none', fontWeight: 600 }}>
+                            <a href="tel:+919899450419" style={{ color: 'var(--text-main)', fontSize: 'clamp(0.85rem, 2vw, 0.95rem)', textDecoration: 'none', fontWeight: 600 }}>
                                 +91 98994 50419
                             </a>
-                            <div style={{ color: '#666', fontSize: '0.85rem' }}>
+                            <div style={{ color: '#666', fontSize: 'clamp(0.75rem, 1.8vw, 0.85rem)' }}>
                                 Mon–Sat: 5:00 AM – 10:00 PM<br />
                                 Sunday: 6:00 AM – 8:00 PM
                             </div>
@@ -126,29 +126,21 @@ export default function Footer() {
                 {/* Bottom */}
                 <div style={{
                     borderTop: '1px solid var(--border-light)',
-                    paddingTop: '2rem',
+                    paddingTop: 'clamp(1.5rem, 3vw, 2rem)',
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center',
                     flexWrap: 'wrap',
                     gap: '1rem',
                 }}>
-                    <div style={{ color: '#444', fontSize: '0.85rem' }}>
+                    <div style={{ color: '#444', fontSize: 'clamp(0.75rem, 2vw, 0.85rem)' }}>
                         © {new Date().getFullYear()} Just Fitt Gym. All rights reserved. Dwarka, Delhi.
                     </div>
-                    <div style={{ color: 'var(--text-main)', fontSize: '0.85rem', fontFamily: 'Inter, sans-serif', fontWeight: 700, textTransform: 'capitalize', letterSpacing: '0.1em' }}>
+                    <div style={{ color: 'var(--text-main)', fontSize: 'clamp(0.75rem, 2vw, 0.85rem)', fontFamily: 'Inter, sans-serif', fontWeight: 700, textTransform: 'capitalize', letterSpacing: '0.1em' }}>
                         NO EXCUSES. JUST FITT. 💪
                     </div>
                 </div>
             </div>
-
-            <style>{`
-        @media (max-width: 768px) {
-          footer > div > div:first-child {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
         </footer>
     );
 }

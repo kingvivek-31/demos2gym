@@ -13,9 +13,9 @@ export default function Contact() {
     };
 
     return (
-        <section id="contact" style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+        <section id="contact" style={{ background: 'var(--bg-main)', padding: 'clamp(4rem, 10vw, 10rem) 0' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)' }}>
+                <div style={{ textAlign: 'center', marginBottom: 'clamp(3rem, 8vw, 6rem)' }}>
                     <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                         Get In Touch
                     </div>
@@ -24,7 +24,7 @@ export default function Contact() {
                     </h2>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 'clamp(2rem, 5vw, 4rem)' }}>
                     {/* Left — Info */}
                     <div>
                         {/* Address */}
@@ -110,7 +110,7 @@ export default function Contact() {
                         </a>
 
                         {/* Map */}
-                        <div style={{ marginTop: '1.5rem', border: '1px solid var(--border-light)' }}>
+                        <div style={{ marginTop: 'clamp(1rem, 3vw, 1.5rem)', border: '1px solid var(--border-light)' }}>
                             <iframe
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.6!2d77.0510!3d28.5944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1b1c0b7d2f8d%3A0x0!2sSector%2011%20Dwarka%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000"
                                 width="100%"
@@ -128,30 +128,30 @@ export default function Contact() {
                         <div style={{
                             background: 'var(--bg-card)',
                             border: '1px solid var(--border-light)',
-                            padding: '3rem 2.5rem',
+                            padding: 'clamp(2rem, 5vw, 3rem) clamp(1.5rem, 5vw, 2.5rem)',
                         }}>
                             <div className="font-display" style={{
-                                fontSize: '1.5rem', fontWeight: 800, textTransform: 'capitalize',
+                                fontSize: 'clamp(1.2rem, 3vw, 1.5rem)', fontWeight: 800, textTransform: 'capitalize',
                                 marginBottom: '0.5rem',
                             }}>
                                 Book Your Free Trial
                             </div>
-                            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '2rem' }}>
+                            <p style={{ color: 'var(--text-muted)', fontSize: 'clamp(0.85rem, 2vw, 0.9rem)', marginBottom: '2rem' }}>
                                 Fill the form and our team will reach out within 24 hours.
                             </p>
 
                             {sent && (
                                 <div style={{
                                     background: 'rgba(37,211,102,0.15)', border: '1px solid var(--border-light)',
-                                    color: '#25D366', padding: '1rem', marginBottom: '1.5rem',
+                                    color: '#25D366', padding: 'clamp(0.75rem, 2vw, 1rem)', marginBottom: '1.5rem',
                                     fontFamily: 'Inter, sans-serif', fontWeight: 700,
-                                    textTransform: 'capitalize', letterSpacing: '0.05em',
+                                    textTransform: 'capitalize', letterSpacing: '0.05em', fontSize: 'clamp(0.85rem, 2vw, 0.9rem)',
                                 }}>
                                     ✓ Message sent! We'll contact you soon.
                                 </div>
                             )}
 
-                            <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                            <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 'clamp(0.75rem, 2vw, 1rem)' }}>
                                 <input
                                     className="contact-input"
                                     type="text"
@@ -191,14 +191,6 @@ export default function Contact() {
                     </div>
                 </div>
             </div>
-
-            <style>{`
-        @media (max-width: 900px) {
-          #contact > div > div:last-child {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
         </section>
     );
 }

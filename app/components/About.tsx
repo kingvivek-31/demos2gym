@@ -17,32 +17,32 @@ const stats = [
 
 export default function About() {
     return (
-        <section id="about" style={{ background: 'var(--bg-main)', padding: '10rem 0', position: 'relative', overflow: 'hidden' }}>
+        <section id="about" style={{ background: 'var(--bg-main)', padding: 'clamp(4rem, 10vw, 10rem) 0', position: 'relative', overflow: 'hidden' }}>
             {/* BG Accent */}
             <div style={{
-                position: 'absolute', top: '50%', right: '-200px', width: '600px', height: '600px',
-                borderRadius: '50%', background: 'var(--icon-bg)', transform: 'translateY(-50%)',
+                position: 'absolute', top: '50%', right: 'clamp(-300px, -20vw, -100px)', width: 'clamp(300px, 50vw, 600px)', height: 'clamp(300px, 50vw, 600px)',
+                borderRadius: '50%', background: 'var(--icon-bg)', transform: 'translateY(-50%)', zIndex: 0,
             }} />
 
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 clamp(1rem, 5vw, 2rem)', position: 'relative', zIndex: 1 }}>
                 {/* Mini stats */}
                 <div style={{
-                    display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1px',
-                    background: 'var(--icon-bg)', marginBottom: '8rem',
+                    display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '1px',
+                    background: 'var(--icon-bg)', marginBottom: 'clamp(4rem, 8vw, 8rem)',
                 }}>
                     {stats.map((s, i) => (
                         <div key={i} style={{
                             background: 'var(--bg-main)',
-                            padding: '2rem',
+                            padding: 'clamp(1.25rem, 5vw, 2rem)',
                             textAlign: 'center',
                         }}>
                             <div className="font-display" style={{
-                                fontSize: 'clamp(2rem, 4vw, 3.5rem)',
+                                fontSize: 'clamp(1.5rem, 4vw, 3.5rem)',
                                 fontWeight: 900,
                                 color: 'var(--text-main)',
                                 lineHeight: 1,
                             }}>{s.value}</div>
-                            <div style={{ color: 'var(--text-muted)', fontSize: '0.9rem', textTransform: 'capitalize', letterSpacing: '0.1em', marginTop: '0.25rem' }}>
+                            <div style={{ color: 'var(--text-muted)', fontSize: 'clamp(0.75rem, 2vw, 0.9rem)', textTransform: 'capitalize', letterSpacing: '0.1em', marginTop: '0.25rem' }}>
                                 {s.label}
                             </div>
                         </div>
@@ -50,7 +50,7 @@ export default function About() {
                 </div>
 
                 {/* Main content grid */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '5rem', alignItems: 'center' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 'clamp(2rem, 8vw, 5rem)', alignItems: 'center' }}>
 
                     {/* Left */}
                     <div className="animate-reveal-left">
