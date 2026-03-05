@@ -11,18 +11,18 @@ const quickLinks = [
 
 export default function Footer() {
     return (
-        <footer style={{ background: '#000', borderTop: '1px solid rgba(229,28,35,0.3)' }}>
+        <footer style={{ background: 'var(--bg-main)', borderTop: '1px solid var(--border-light)' }}>
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '4rem 2rem 2rem' }}>
                 <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr', gap: '4rem', marginBottom: '3rem' }}>
                     {/* Brand */}
                     <div>
                         <div className="font-display" style={{
                             fontSize: '2rem', fontWeight: 900, letterSpacing: '0.05em',
-                            textTransform: 'uppercase', marginBottom: '1rem',
+                            textTransform: 'capitalize', marginBottom: '1rem',
                         }}>
-                            <span style={{ color: '#e51c23' }}>JUST</span>
+                            <span style={{ color: 'var(--text-main)' }}>JUST</span>
                             <span style={{ color: 'white' }}> FITT</span>
-                            <span style={{ color: '#e51c23' }}> GYM</span>
+                            <span style={{ color: 'var(--text-main)' }}> GYM</span>
                         </div>
                         <p style={{ color: '#666', lineHeight: 1.8, fontSize: '0.9rem', maxWidth: '320px', marginBottom: '1.5rem' }}>
                             Dwarka's premier fitness center. We are committed to transforming lives through
@@ -36,12 +36,12 @@ export default function Footer() {
                                 rel="noopener noreferrer"
                                 style={{
                                     width: '40px', height: '40px',
-                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                                     textDecoration: 'none', fontSize: '1.1rem',
                                     transition: 'border-color 0.3s, background 0.3s',
                                 }}
-                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#e51c23'; e.currentTarget.style.background = 'rgba(229,28,35,0.15)'; }}
+                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#ffffff'; e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)'; }}
                                 onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'; e.currentTarget.style.background = '#111'; }}
                                 aria-label="Instagram"
                             >📸</a>
@@ -51,12 +51,12 @@ export default function Footer() {
                                 rel="noopener noreferrer"
                                 style={{
                                     width: '40px', height: '40px',
-                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                                     textDecoration: 'none', fontSize: '1.1rem',
                                     transition: 'border-color 0.3s, background 0.3s',
                                 }}
-                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#e51c23'; e.currentTarget.style.background = 'rgba(229,28,35,0.15)'; }}
+                                onMouseEnter={e => { e.currentTarget.style.borderColor = '#ffffff'; e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)'; }}
                                 onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'; e.currentTarget.style.background = '#111'; }}
                                 aria-label="Facebook"
                             >👥</a>
@@ -66,7 +66,7 @@ export default function Footer() {
                                 rel="noopener noreferrer"
                                 style={{
                                     width: '40px', height: '40px',
-                                    background: '#111', border: '1px solid rgba(255,255,255,0.1)',
+                                    background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                                     textDecoration: 'none', fontSize: '1.1rem',
                                     transition: 'border-color 0.3s, background 0.3s',
@@ -81,8 +81,8 @@ export default function Footer() {
                     {/* Quick Links */}
                     <div>
                         <div className="font-display" style={{
-                            fontSize: '1rem', fontWeight: 800, textTransform: 'uppercase',
-                            letterSpacing: '0.15em', color: '#e51c23', marginBottom: '1.25rem',
+                            fontSize: '1rem', fontWeight: 800, textTransform: 'capitalize',
+                            letterSpacing: '0.15em', color: 'var(--text-main)', marginBottom: '1.25rem',
                         }}>Quick Links</div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
                             {quickLinks.map(l => (
@@ -90,7 +90,7 @@ export default function Footer() {
                                     key={l.href}
                                     href={l.href}
                                     style={{ color: '#666', textDecoration: 'none', fontSize: '0.9rem', transition: 'color 0.2s' }}
-                                    onMouseEnter={e => (e.currentTarget.style.color = '#e51c23')}
+                                    onMouseEnter={e => (e.currentTarget.style.color = '#ffffff')}
                                     onMouseLeave={e => (e.currentTarget.style.color = '#666')}
                                 >
                                     → {l.label}
@@ -102,8 +102,8 @@ export default function Footer() {
                     {/* Contact Info */}
                     <div>
                         <div className="font-display" style={{
-                            fontSize: '1rem', fontWeight: 800, textTransform: 'uppercase',
-                            letterSpacing: '0.15em', color: '#e51c23', marginBottom: '1.25rem',
+                            fontSize: '1rem', fontWeight: 800, textTransform: 'capitalize',
+                            letterSpacing: '0.15em', color: 'var(--text-main)', marginBottom: '1.25rem',
                         }}>Contact</div>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
                             <div style={{ color: '#666', fontSize: '0.9rem', lineHeight: 1.7 }}>
@@ -112,7 +112,7 @@ export default function Footer() {
                                 Sector 11, Dwarka<br />
                                 Delhi – 110075
                             </div>
-                            <a href="tel:+919899450419" style={{ color: '#e51c23', fontSize: '0.95rem', textDecoration: 'none', fontWeight: 600 }}>
+                            <a href="tel:+919899450419" style={{ color: 'var(--text-main)', fontSize: '0.95rem', textDecoration: 'none', fontWeight: 600 }}>
                                 +91 98994 50419
                             </a>
                             <div style={{ color: '#666', fontSize: '0.85rem' }}>
@@ -125,7 +125,7 @@ export default function Footer() {
 
                 {/* Bottom */}
                 <div style={{
-                    borderTop: '1px solid rgba(255,255,255,0.07)',
+                    borderTop: '1px solid var(--border-light)',
                     paddingTop: '2rem',
                     display: 'flex',
                     justifyContent: 'space-between',
@@ -136,7 +136,7 @@ export default function Footer() {
                     <div style={{ color: '#444', fontSize: '0.85rem' }}>
                         © {new Date().getFullYear()} Just Fitt Gym. All rights reserved. Dwarka, Delhi.
                     </div>
-                    <div style={{ color: '#e51c23', fontSize: '0.85rem', fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em' }}>
+                    <div style={{ color: 'var(--text-main)', fontSize: '0.85rem', fontFamily: 'Inter, sans-serif', fontWeight: 700, textTransform: 'capitalize', letterSpacing: '0.1em' }}>
                         NO EXCUSES. JUST FITT. 💪
                     </div>
                 </div>

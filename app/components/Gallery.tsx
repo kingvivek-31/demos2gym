@@ -10,14 +10,14 @@ const galleryItems = [
 
 export default function Gallery() {
     return (
-        <section style={{ background: '#0a0a0a', padding: '7rem 0' }}>
+        <section style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
                 <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-                    <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '3px solid #e51c23', paddingLeft: 0, paddingBottom: '0.3rem' }}>
+                    <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                         Gallery
                     </div>
                     <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
-                        INSIDE <span style={{ color: '#e51c23' }}>JUST FITT GYM</span>
+                        INSIDE <span style={{ color: 'var(--text-main)' }}>JUST FITT GYM</span>
                     </h2>
                 </div>
 
@@ -27,7 +27,7 @@ export default function Gallery() {
                             <img src={item.src} alt={item.label} loading="lazy" />
                             <div className="overlay">
                                 <span className="font-display" style={{
-                                    fontSize: '1.3rem', fontWeight: 900, textTransform: 'uppercase',
+                                    fontSize: '1.3rem', fontWeight: 900, textTransform: 'capitalize',
                                     letterSpacing: '0.1em', color: 'white',
                                 }}>{item.label}</span>
                             </div>

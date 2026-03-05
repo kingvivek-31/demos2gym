@@ -27,19 +27,20 @@ export default function Hero() {
             />
 
             <div className="hero-content" style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem', width: '100%' }}>
-                <div style={{ maxWidth: '750px' }}>
+                <div style={{ maxWidth: '850px' }}>
                     {/* Tag */}
                     <div style={{ marginBottom: '1.5rem' }}>
                         <span style={{
-                            fontFamily: "'Barlow Condensed', sans-serif",
-                            fontSize: '0.9rem',
+                            fontFamily: 'Inter, sans-serif',
+                            fontSize: '0.85rem',
                             fontWeight: 700,
-                            letterSpacing: '0.3em',
+                            letterSpacing: '0.1rem',
                             textTransform: 'uppercase',
-                            color: '#e51c23',
-                            border: '1px solid rgba(229,28,35,0.4)',
-                            padding: '0.35rem 1rem',
+                            color: 'var(--text-main)',
+                            background: 'var(--accent)',
+                            padding: '0.4rem 1.25rem',
                             display: 'inline-block',
+                            borderRadius: '16px',
                         }}>
                             🔥 Dwarka's Premier Gym
                         </span>
@@ -47,29 +48,34 @@ export default function Hero() {
 
                     {/* Headline */}
                     <h1 className="font-display animate-reveal visible" style={{
-                        fontSize: 'clamp(3.5rem, 8vw, 7rem)',
+                        fontSize: 'clamp(4rem, 10vw, 8.5rem)',
                         fontWeight: 900,
-                        textTransform: 'uppercase',
+                        textTransform: 'capitalize',
                         lineHeight: 0.95,
                         letterSpacing: '-0.02em',
                         marginBottom: '1.5rem',
                     }}>
                         TRANSFORM
                         <br />
-                        <span style={{ color: '#e51c23' }}>YOUR BODY</span>
+                        <span style={{ position: 'relative', display: 'inline-block' }}>
+                            <span style={{ position: 'relative', zIndex: 1, color: 'var(--text-main)' }}>YOUR BODY</span>
+                            <svg style={{ position: 'absolute', bottom: '8%', left: '-2%', width: '104%', height: '30%', zIndex: 0 }} viewBox="0 0 100 20" preserveAspectRatio="none">
+                                <path d="M0,10 Q50,20 100,10 L100,20 Q50,30 0,20 Z" fill="var(--accent)" />
+                            </svg>
+                        </span>
                         <br />
-                        <span style={{ fontSize: '55%', fontWeight: 700, color: '#cccccc', letterSpacing: '0.05em' }}>
+                        <span style={{ fontSize: '55%', fontWeight: 700, color: 'var(--text-muted)', letterSpacing: '0.05em' }}>
                             AT JUST FITT GYM
                         </span>
                     </h1>
 
                     {/* Sub */}
                     <p className="animate-reveal visible delay-200" style={{
-                        fontSize: 'clamp(1rem, 2vw, 1.2rem)',
-                        color: '#aaaaaa',
+                        fontSize: 'clamp(1.1rem, 2.5vw, 1.4rem)',
+                        color: 'var(--text-muted)',
                         lineHeight: 1.7,
-                        marginBottom: '2.5rem',
-                        maxWidth: '520px',
+                        marginBottom: '3rem',
+                        maxWidth: '600px',
                     }}>
                         State-of-the-art equipment, expert trainers, and a powerful community
                         to help you reach your fitness goals in Dwarka, Delhi.
@@ -77,10 +83,10 @@ export default function Hero() {
 
                     {/* CTA Buttons */}
                     <div className="animate-reveal visible delay-300" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                        <a href="#membership" className="btn-primary" style={{ fontSize: '1.05rem' }}>
-                            ⚡ Join Now
+                        <a href="#membership" className="btn-primary">
+                            → Join Now
                         </a>
-                        <a href="#contact" className="btn-outline" style={{ fontSize: '1.05rem' }}>
+                        <a href="#contact" className="btn-outline">
                             Book Free Trial
                         </a>
                     </div>
@@ -100,8 +106,8 @@ export default function Hero() {
                 alignItems: 'center',
                 gap: '0.3rem',
             }}>
-                <span style={{ fontFamily: "'Barlow Condensed'", fontSize: '0.75rem', letterSpacing: '0.2em', color: '#888', textTransform: 'uppercase' }}>Scroll</span>
-                <svg width="24" height="24" fill="none" stroke="#e51c23" strokeWidth="2" viewBox="0 0 24 24">
+                <span style={{ fontFamily: 'Inter', fontSize: '0.75rem', letterSpacing: '0.2em', color: 'var(--text-muted)', textTransform: 'capitalize' }}>Scroll</span>
+                <svg width="24" height="24" fill="none" stroke='var(--text-main)' strokeWidth="2" viewBox="0 0 24 24">
                     <path d="M12 5v14M5 12l7 7 7-7" />
                 </svg>
             </div>
@@ -120,7 +126,7 @@ export default function Hero() {
                 left: 0,
                 right: 0,
                 zIndex: 3,
-                background: 'rgba(229,28,35,0.95)',
+                background: 'var(--icon-bg)',
                 backdropFilter: 'blur(10px)',
             }}>
                 <div style={{
@@ -131,13 +137,14 @@ export default function Hero() {
                     justifyContent: 'space-around',
                     flexWrap: 'wrap',
                     gap: '1rem',
+                    color: 'var(--text-main)',
                 }}>
                     {stats.map((s, i) => (
                         <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                             <span style={{ fontSize: '1.5rem' }}>{s.icon}</span>
                             <div>
                                 <div className="font-display" style={{ fontSize: '1.5rem', fontWeight: 900, lineHeight: 1 }}>{s.value}</div>
-                                <div style={{ fontSize: '0.8rem', opacity: 0.85, textTransform: 'uppercase', letterSpacing: '0.1em' }}>{s.label}</div>
+                                <div style={{ fontSize: '0.8rem', opacity: 0.85, textTransform: 'capitalize', letterSpacing: '0.1em' }}>{s.label}</div>
                             </div>
                         </div>
                     ))}

@@ -17,32 +17,32 @@ const stats = [
 
 export default function About() {
     return (
-        <section id="about" style={{ background: '#0a0a0a', padding: '7rem 0', position: 'relative', overflow: 'hidden' }}>
+        <section id="about" style={{ background: 'var(--bg-main)', padding: '10rem 0', position: 'relative', overflow: 'hidden' }}>
             {/* BG Accent */}
             <div style={{
                 position: 'absolute', top: '50%', right: '-200px', width: '600px', height: '600px',
-                borderRadius: '50%', background: 'rgba(229,28,35,0.04)', transform: 'translateY(-50%)',
+                borderRadius: '50%', background: 'var(--icon-bg)', transform: 'translateY(-50%)',
             }} />
 
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
                 {/* Mini stats */}
                 <div style={{
                     display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1px',
-                    background: 'rgba(255,255,255,0.05)', marginBottom: '5rem',
+                    background: 'var(--icon-bg)', marginBottom: '8rem',
                 }}>
                     {stats.map((s, i) => (
                         <div key={i} style={{
-                            background: '#0a0a0a',
+                            background: 'var(--bg-main)',
                             padding: '2rem',
                             textAlign: 'center',
                         }}>
                             <div className="font-display" style={{
                                 fontSize: 'clamp(2rem, 4vw, 3.5rem)',
                                 fontWeight: 900,
-                                color: '#e51c23',
+                                color: 'var(--text-main)',
                                 lineHeight: 1,
                             }}>{s.value}</div>
-                            <div style={{ color: '#888', fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '0.1em', marginTop: '0.25rem' }}>
+                            <div style={{ color: 'var(--text-muted)', fontSize: '0.9rem', textTransform: 'capitalize', letterSpacing: '0.1em', marginTop: '0.25rem' }}>
                                 {s.label}
                             </div>
                         </div>
@@ -56,10 +56,10 @@ export default function About() {
                     <div className="animate-reveal-left">
                         <div className="section-tag">About Us</div>
                         <h2 className="section-title" style={{ marginBottom: '1.5rem' }}>
-                            ABOUT<br /><span style={{ color: '#e51c23' }}>JUST FITT GYM</span>
+                            ABOUT<br /><span style={{ color: 'var(--text-main)' }}>JUST FITT GYM</span>
                         </h2>
-                        <p style={{ color: '#aaa', lineHeight: 1.8, fontSize: '1.05rem', marginBottom: '2rem' }}>
-                            Just Fitt Gym is a premium, well-equipped fitness center in <strong style={{ color: '#fff' }}>Dwarka, Delhi</strong>,
+                        <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, fontSize: '1.05rem', marginBottom: '2rem' }}>
+                            Just Fitt Gym is a premium, well-equipped fitness center in <strong style={{ color: 'var(--text-main)' }}>Dwarka, Delhi</strong>,
                             designed for both beginners and advanced athletes. We are committed to helping every member
                             achieve their fitness goals through expert guidance, top-tier equipment, and an
                             energetic, supportive community.
@@ -68,11 +68,12 @@ export default function About() {
                             {features.map((f, i) => (
                                 <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                                     <span style={{
-                                        width: '24px', height: '24px', background: '#e51c23',
+                                        width: '24px', height: '24px', background: 'var(--icon-bg)',
                                         borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
                                         fontSize: '0.7rem', fontWeight: 900, flexShrink: 0,
+                                        color: 'var(--text-main)',
                                     }}>✓</span>
-                                    <span style={{ color: '#ddd', fontSize: '1rem' }}>{f}</span>
+                                    <span style={{ color: 'var(--text-muted)', fontSize: '1rem' }}>{f}</span>
                                 </div>
                             ))}
                         </div>
@@ -84,7 +85,7 @@ export default function About() {
                         <div style={{
                             position: 'absolute', top: '-20px', left: '-20px',
                             width: '60%', height: '60%',
-                            border: '3px solid #e51c23',
+                            border: '1px solid var(--border-light)',
                             zIndex: 0,
                         }} />
                         <div style={{ position: 'relative', zIndex: 1 }}>
@@ -97,9 +98,10 @@ export default function About() {
                         {/* Red overlay strip */}
                         <div style={{
                             position: 'absolute', bottom: '-20px', right: '-20px',
-                            background: '#e51c23',
+                            background: 'var(--icon-bg)',
                             padding: '1.5rem 2rem',
                             zIndex: 2,
+                            color: 'var(--text-main)',
                         }}>
                             <div className="font-display" style={{ fontSize: '2rem', fontWeight: 900, lineHeight: 1 }}>EST.</div>
                             <div className="font-display" style={{ fontSize: '2.5rem', fontWeight: 900, lineHeight: 1 }}>2019</div>

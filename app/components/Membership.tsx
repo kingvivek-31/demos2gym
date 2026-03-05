@@ -79,16 +79,16 @@ export default function Membership() {
     return (
         <>
             {/* PRICING */}
-            <section id="membership" style={{ background: '#0a0a0a', padding: '7rem 0' }}>
+            <section id="membership" style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
                 <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                        <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '3px solid #e51c23', paddingLeft: 0, paddingBottom: '0.3rem' }}>
+                    <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+                        <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                             Membership
                         </div>
                         <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
-                            CHOOSE YOUR <span style={{ color: '#e51c23' }}>PLAN</span>
+                            CHOOSE YOUR <span style={{ color: 'var(--text-main)' }}>PLAN</span>
                         </h2>
-                        <p style={{ color: '#888', marginTop: '1rem' }}>No hidden fees. Cancel anytime.</p>
+                        <p style={{ color: 'var(--text-muted)', marginTop: '1rem' }}>No hidden fees. Cancel anytime.</p>
                     </div>
 
                     <div style={{
@@ -102,11 +102,12 @@ export default function Membership() {
                                 {p.featured && (
                                     <div style={{
                                         position: 'absolute', top: '-1px', left: '50%', transform: 'translateX(-50%)',
-                                        background: '#e51c23',
+                                        background: 'var(--icon-bg)',
+                                        color: 'var(--text-main)',
                                         padding: '0.4rem 1.5rem',
-                                        fontFamily: "'Barlow Condensed', sans-serif",
+                                        fontFamily: 'Inter, sans-serif',
                                         fontWeight: 800, fontSize: '0.85rem',
-                                        textTransform: 'uppercase', letterSpacing: '0.15em',
+                                        textTransform: 'capitalize', letterSpacing: '0.15em',
                                         whiteSpace: 'nowrap',
                                     }}>
                                         ⭐ Most Popular
@@ -115,29 +116,29 @@ export default function Membership() {
 
                                 <div style={{ marginTop: p.featured ? '1.5rem' : 0 }}>
                                     <div className="font-display" style={{
-                                        fontSize: '1.1rem', fontWeight: 700, textTransform: 'uppercase',
-                                        letterSpacing: '0.15em', color: p.featured ? '#ff6666' : '#e51c23',
+                                        fontSize: '1.1rem', fontWeight: 700, textTransform: 'capitalize',
+                                        letterSpacing: '0.15em', color: p.featured ? '#ff6666' : '#ffffff',
                                         marginBottom: '0.5rem',
                                     }}>{p.name}</div>
 
                                     <div style={{ marginBottom: '0.5rem' }}>
                                         <span className="font-display" style={{ fontSize: '3.5rem', fontWeight: 900, lineHeight: 1 }}>{p.price}</span>
-                                        <span style={{ color: '#888', fontSize: '0.95rem' }}>{p.period}</span>
+                                        <span style={{ color: 'var(--text-muted)', fontSize: '0.95rem' }}>{p.period}</span>
                                     </div>
 
-                                    <p style={{ color: '#888', fontSize: '0.9rem', marginBottom: '2rem', borderBottom: '1px solid rgba(255,255,255,0.07)', paddingBottom: '1.5rem' }}>{p.desc}</p>
+                                    <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '2rem', borderBottom: '1px solid var(--border-light)', paddingBottom: '1.5rem' }}>{p.desc}</p>
 
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '2rem' }}>
                                         {p.features.map((f, j) => (
                                             <div key={j} style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start', fontSize: '0.9rem' }}>
-                                                <span style={{ color: '#e51c23', fontWeight: 900, marginTop: '1px' }}>✓</span>
-                                                <span style={{ color: '#ddd' }}>{f}</span>
+                                                <span style={{ color: 'var(--text-main)', fontWeight: 900, marginTop: '1px' }}>✓</span>
+                                                <span style={{ color: 'var(--text-muted)' }}>{f}</span>
                                             </div>
                                         ))}
                                         {p.notIncluded.map((f, j) => (
                                             <div key={j} style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start', fontSize: '0.9rem', opacity: 0.35 }}>
-                                                <span style={{ color: '#888', fontWeight: 900, marginTop: '1px' }}>✗</span>
-                                                <span style={{ color: '#888' }}>{f}</span>
+                                                <span style={{ color: 'var(--text-muted)', fontWeight: 900, marginTop: '1px' }}>✗</span>
+                                                <span style={{ color: 'var(--text-muted)' }}>{f}</span>
                                             </div>
                                         ))}
                                     </div>
@@ -165,14 +166,14 @@ export default function Membership() {
             </section>
 
             {/* TESTIMONIALS */}
-            <section style={{ background: '#000', padding: '7rem 0' }}>
+            <section style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
                 <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                        <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '3px solid #e51c23', paddingLeft: 0, paddingBottom: '0.3rem' }}>
+                    <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+                        <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                             Testimonials
                         </div>
                         <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
-                            WHAT MEMBERS <span style={{ color: '#e51c23' }}>SAY</span>
+                            WHAT MEMBERS <span style={{ color: 'var(--text-main)' }}>SAY</span>
                         </h2>
                     </div>
 
@@ -181,17 +182,17 @@ export default function Membership() {
                             <div key={i} className={`testimonial-card animate-reveal visible delay-${(i + 1) * 200}`}>
                                 <div style={{ display: 'flex', marginBottom: '1rem' }}>
                                     {Array(t.rating).fill(null).map((_, j) => (
-                                        <span key={j} style={{ color: '#e51c23', fontSize: '1.1rem' }}>★</span>
+                                        <span key={j} style={{ color: 'var(--text-main)', fontSize: '1.1rem' }}>★</span>
                                     ))}
                                 </div>
-                                <p style={{ color: '#ccc', lineHeight: 1.8, fontSize: '1rem', marginBottom: '1.5rem', fontStyle: 'italic' }}>
+                                <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, fontSize: '1rem', marginBottom: '1.5rem', fontStyle: 'italic' }}>
                                     "{t.text}"
                                 </p>
-                                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', borderTop: '1px solid rgba(255,255,255,0.07)', paddingTop: '1rem' }}>
+                                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', borderTop: '1px solid var(--border-light)', paddingTop: '1rem' }}>
                                     <div style={{
-                                        width: '42px', height: '42px', background: '#e51c23',
+                                        width: '42px', height: '42px', background: 'var(--icon-bg)', color: 'var(--text-main)',
                                         borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                        fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 900, fontSize: '1.1rem',
+                                        fontFamily: 'Inter, sans-serif', fontWeight: 900, fontSize: '1.1rem',
                                     }}>
                                         {t.name[0]}
                                     </div>

@@ -25,10 +25,10 @@ export default function Navbar() {
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                 {/* Logo */}
                 <a href="#home" style={{ textDecoration: 'none' }}>
-                    <span className="font-display" style={{ fontSize: '1.7rem', fontWeight: 900, letterSpacing: '0.05em', textTransform: 'uppercase' }}>
-                        <span style={{ color: '#e51c23' }}>JUST</span>
-                        <span style={{ color: 'white' }}> FITT</span>
-                        <span style={{ color: '#e51c23' }}> GYM</span>
+                    <span className="font-display" style={{ fontSize: '1.7rem', fontWeight: 900, letterSpacing: '0.05em', textTransform: 'capitalize' }}>
+                        <span style={{ color: 'var(--text-main)' }}>JUST</span>
+                        <span style={{ color: 'var(--accent)' }}> FITT</span>
+                        <span style={{ color: 'var(--text-main)' }}> GYM</span>
                     </span>
                 </a>
 
@@ -39,17 +39,17 @@ export default function Navbar() {
                             key={l.href}
                             href={l.href}
                             style={{
-                                color: '#ccc',
+                                color: 'var(--text-muted)',
                                 textDecoration: 'none',
-                                fontFamily: "'Barlow Condensed', sans-serif",
+                                fontFamily: 'Inter, sans-serif',
                                 fontWeight: 600,
                                 fontSize: '0.95rem',
                                 letterSpacing: '0.1em',
-                                textTransform: 'uppercase',
+                                textTransform: 'capitalize',
                                 transition: 'color 0.2s',
                             }}
-                            onMouseEnter={e => (e.currentTarget.style.color = '#e51c23')}
-                            onMouseLeave={e => (e.currentTarget.style.color = '#ccc')}
+                            onMouseEnter={e => (e.currentTarget.style.color = 'var(--text-main)')}
+                            onMouseLeave={e => (e.currentTarget.style.color = 'var(--text-muted)')}
                         >
                             {l.label}
                         </a>
@@ -67,7 +67,7 @@ export default function Navbar() {
                     aria-label="Toggle menu"
                 >
                     {[0, 1, 2].map(i => (
-                        <span key={i} style={{ display: 'block', width: '24px', height: '2px', background: menuOpen ? '#e51c23' : 'white', transition: 'all 0.3s' }} />
+                        <span key={i} style={{ display: 'block', width: '24px', height: '2px', background: 'var(--text-main)', transition: 'all 0.3s' }} />
                     ))}
                 </button>
             </div>
@@ -75,8 +75,8 @@ export default function Navbar() {
             {/* Mobile Menu */}
             {menuOpen && (
                 <div style={{
-                    background: 'rgba(0,0,0,0.98)',
-                    borderTop: '1px solid rgba(229,28,35,0.3)',
+                    background: 'var(--bg-card)',
+                    borderTop: '1px solid var(--border-light)',
                     padding: '1.5rem 2rem',
                     display: 'flex',
                     flexDirection: 'column',
@@ -88,13 +88,13 @@ export default function Navbar() {
                             href={l.href}
                             onClick={() => setMenuOpen(false)}
                             style={{
-                                color: 'white',
+                                color: 'var(--text-main)',
                                 textDecoration: 'none',
-                                fontFamily: "'Barlow Condensed', sans-serif",
+                                fontFamily: 'Inter, sans-serif',
                                 fontWeight: 700,
                                 fontSize: '1.3rem',
                                 letterSpacing: '0.1em',
-                                textTransform: 'uppercase',
+                                textTransform: 'capitalize',
                             }}
                         >
                             {l.label}

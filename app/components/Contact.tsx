@@ -13,14 +13,14 @@ export default function Contact() {
     };
 
     return (
-        <section id="contact" style={{ background: '#000', padding: '7rem 0' }}>
+        <section id="contact" style={{ background: 'var(--bg-main)', padding: '10rem 0' }}>
             <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
-                <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                    <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '3px solid #e51c23', paddingLeft: 0, paddingBottom: '0.3rem' }}>
+                <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+                    <div className="section-tag" style={{ borderLeft: 'none', borderBottom: '1px solid var(--border-light)', paddingLeft: 0, paddingBottom: '0.3rem' }}>
                         Get In Touch
                     </div>
                     <h2 className="section-title" style={{ marginTop: '0.5rem' }}>
-                        CONTACT <span style={{ color: '#e51c23' }}>US</span>
+                        CONTACT <span style={{ color: 'var(--text-main)' }}>US</span>
                     </h2>
                 </div>
 
@@ -29,16 +29,16 @@ export default function Contact() {
                     <div>
                         {/* Address */}
                         <div style={{
-                            background: '#111', border: '1px solid rgba(229,28,35,0.2)',
+                            background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                             padding: '2rem', marginBottom: '1.5rem',
                         }}>
                             <div style={{ display: 'flex', gap: '1rem', marginBottom: '0.5rem' }}>
                                 <span style={{ fontSize: '1.5rem' }}>📍</span>
                                 <div>
-                                    <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
+                                    <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'capitalize', marginBottom: '0.5rem' }}>
                                         Our Location
                                     </div>
-                                    <div style={{ color: '#aaa', lineHeight: 1.8, fontSize: '0.95rem' }}>
+                                    <div style={{ color: 'var(--text-muted)', lineHeight: 1.8, fontSize: '0.95rem' }}>
                                         Just Fitt Gym<br />
                                         3, Ashirwad Chowk<br />
                                         Manish Twin Plaza<br />
@@ -51,16 +51,16 @@ export default function Contact() {
 
                         {/* Phone */}
                         <div style={{
-                            background: '#111', border: '1px solid rgba(229,28,35,0.2)',
+                            background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                             padding: '2rem', marginBottom: '1.5rem',
                             display: 'flex', gap: '1rem', alignItems: 'center',
                         }}>
                             <span style={{ fontSize: '1.5rem' }}>📞</span>
                             <div>
-                                <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.25rem' }}>
+                                <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'capitalize', marginBottom: '0.25rem' }}>
                                     Call Us
                                 </div>
-                                <a href="tel:+919899450419" style={{ color: '#e51c23', fontSize: '1.1rem', fontWeight: 600, textDecoration: 'none' }}>
+                                <a href="tel:+919899450419" style={{ color: 'var(--text-main)', fontSize: '1.1rem', fontWeight: 600, textDecoration: 'none' }}>
                                     +91 98994 50419
                                 </a>
                             </div>
@@ -68,16 +68,16 @@ export default function Contact() {
 
                         {/* Hours */}
                         <div style={{
-                            background: '#111', border: '1px solid rgba(229,28,35,0.2)',
+                            background: 'var(--bg-card)', border: '1px solid var(--border-light)',
                             padding: '2rem', marginBottom: '1.5rem',
                             display: 'flex', gap: '1rem', alignItems: 'flex-start',
                         }}>
                             <span style={{ fontSize: '1.5rem' }}>🕐</span>
                             <div>
-                                <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.5rem' }}>
+                                <div className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, textTransform: 'capitalize', marginBottom: '0.5rem' }}>
                                     Opening Hours
                                 </div>
-                                <div style={{ color: '#aaa', fontSize: '0.9rem', lineHeight: 1.8 }}>
+                                <div style={{ color: 'var(--text-muted)', fontSize: '0.9rem', lineHeight: 1.8 }}>
                                     Monday – Saturday: 5:00 AM – 10:00 PM<br />
                                     Sunday: 6:00 AM – 8:00 PM
                                 </div>
@@ -93,8 +93,8 @@ export default function Contact() {
                                 display: 'flex', alignItems: 'center', gap: '0.75rem',
                                 background: '#25D366', color: 'white',
                                 padding: '1rem 1.75rem',
-                                fontFamily: "'Barlow Condensed', sans-serif",
-                                fontWeight: 700, fontSize: '1.1rem', textTransform: 'uppercase',
+                                fontFamily: 'Inter, sans-serif',
+                                fontWeight: 700, fontSize: '1.1rem', textTransform: 'capitalize',
                                 letterSpacing: '0.1em', textDecoration: 'none',
                                 transition: 'background 0.3s',
                                 width: 'fit-content',
@@ -110,7 +110,7 @@ export default function Contact() {
                         </a>
 
                         {/* Map */}
-                        <div style={{ marginTop: '1.5rem', border: '1px solid rgba(229,28,35,0.2)' }}>
+                        <div style={{ marginTop: '1.5rem', border: '1px solid var(--border-light)' }}>
                             <iframe
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.6!2d77.0510!3d28.5944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1b1c0b7d2f8d%3A0x0!2sSector%2011%20Dwarka%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000"
                                 width="100%"
@@ -126,26 +126,26 @@ export default function Contact() {
                     {/* Right — Form */}
                     <div>
                         <div style={{
-                            background: '#111',
-                            border: '1px solid rgba(255,255,255,0.05)',
-                            padding: '2.5rem',
+                            background: 'var(--bg-card)',
+                            border: '1px solid var(--border-light)',
+                            padding: '3rem 2.5rem',
                         }}>
                             <div className="font-display" style={{
-                                fontSize: '1.5rem', fontWeight: 800, textTransform: 'uppercase',
+                                fontSize: '1.5rem', fontWeight: 800, textTransform: 'capitalize',
                                 marginBottom: '0.5rem',
                             }}>
                                 Book Your Free Trial
                             </div>
-                            <p style={{ color: '#888', fontSize: '0.9rem', marginBottom: '2rem' }}>
+                            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginBottom: '2rem' }}>
                                 Fill the form and our team will reach out within 24 hours.
                             </p>
 
                             {sent && (
                                 <div style={{
-                                    background: 'rgba(37,211,102,0.15)', border: '1px solid #25D366',
+                                    background: 'rgba(37,211,102,0.15)', border: '1px solid var(--border-light)',
                                     color: '#25D366', padding: '1rem', marginBottom: '1.5rem',
-                                    fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700,
-                                    textTransform: 'uppercase', letterSpacing: '0.05em',
+                                    fontFamily: 'Inter, sans-serif', fontWeight: 700,
+                                    textTransform: 'capitalize', letterSpacing: '0.05em',
                                 }}>
                                     ✓ Message sent! We'll contact you soon.
                                 </div>
@@ -183,8 +183,8 @@ export default function Contact() {
                                     onChange={e => setForm({ ...form, message: e.target.value })}
                                     style={{ resize: 'vertical' }}
                                 />
-                                <button type="submit" className="btn-primary" style={{ width: '100%', fontSize: '1rem', marginTop: '0.5rem' }}>
-                                    Send Message ⚡
+                                <button type="submit" className="btn-primary" style={{ width: '100%', marginTop: '1rem' }}>
+                                    Send Message →
                                 </button>
                             </form>
                         </div>
